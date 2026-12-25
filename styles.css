@@ -6,7 +6,7 @@
      z-index 2: .wallpaper         (Santa on a Sleigh SVG layer)
      z-index 3: .layer-scenery-fg  (fence, lantern, wreath, presents, snowman, tree)
      z-index 4: .top-lights        (overhanging snowy branch + glowing C9 bulbs)
-     z-index 5: .greeting-stage    (oversized glowing 3D cursive headline)
+     z-index 5: .greeting-stage    (oversized glowing 3D headline)
      z-index 6: #snowfall          (4-layer constant heavy snowfall canvas)
    ========================================================================== */
 
@@ -401,7 +401,7 @@ body {
   isolation: isolate;
 }
 
-/* Atmospheric halo behind the text to make the glowing cursive pop */
+/* Atmospheric halo behind the text to make the glowing headline pop */
 .greeting-wrap::before {
   content: "";
   position: absolute;

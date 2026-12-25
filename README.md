@@ -6,7 +6,7 @@ A cinematic, single-page animated Christmas greeting built with plain HTML, CSS,
 
 ## Features
 
-- **Oversized 3D glowing cursive greeting** positioned centre-left with a festive Santa hat perched on `Ssebo`, multi-color gradient lettering, layered shadows/glow, and a sweeping golden flourish with holly leaves and berries.
+- **Oversized 3D glowing greeting** in bold, readable `Poppins` typography positioned centre-left with a festive Santa hat perched on `Ssebo`, multi-color gradient lettering, layered shadows/glow, and a sweeping golden flourish with holly leaves and berries.
 - **Layered winter-night scenery** built as separate vector layers:
   - Starry winter night sky with twinkling stars and drifting aurora glow.
   - Distant misty snow-covered pine forest and snowy hills.
