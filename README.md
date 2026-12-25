@@ -1,12 +1,12 @@
-# Nyago Donjoze — merry Chritmass.
+# Ssebo FM 106.3 — Merry Christmas
 
 A cinematic, single-page animated Christmas greeting built with plain HTML, CSS, inline SVG, Canvas 2D, and vanilla JavaScript — zero frameworks, zero build step, and ready for GitHub Pages.
 
-> **"Nyago Donjoze wishes u a fuckin' merry Chritmass."**
+> **"Ssebo FM 106.3, Kirimani wishes you a merry Christmas"**
 
 ## Features
 
-- **Oversized 3D glowing cursive greeting** positioned centre-left with a festive Santa hat perched on `Nyago`, multi-color gradient lettering, layered shadows/glow, and a sweeping golden flourish with holly leaves and berries.
+- **Oversized 3D glowing cursive greeting** positioned centre-left with a festive Santa hat perched on `Ssebo`, multi-color gradient lettering, layered shadows/glow, and a sweeping golden flourish with holly leaves and berries.
 - **Layered winter-night scenery** built as separate vector layers:
   - Starry winter night sky with twinkling stars and drifting aurora glow.
   - Distant misty snow-covered pine forest and snowy hills.
@@ -15,7 +15,7 @@ A cinematic, single-page animated Christmas greeting built with plain HTML, CSS,
   - Rustic snow-covered wooden fence, flickering vintage lantern, lush Christmas wreath with red satin bow, and wrapped Christmas presents.
   - Smiling snowman with fluttering scarf and a radiant glowing Christmas tree near the lower centre.
   - Overhanging snow-covered branches with twinkling C9 Christmas bulbs across the top.
-- **Isolated existing background layer** (`div.wallpaper`) preserved untouched from the original project with **no CSS filters, hue rotations, or color-cycling overlays** applied to it.
+- **Animated Santa on a Sleigh layer** (`div.wallpaper`) featuring jolly waving Santa, an overflowing toy sack with wrapped presents, ornate gold sleigh runners, and a gentle gliding animation under the moonlight.
 - **Constant heavy 4-layer snowfall** rendered locally on `<canvas id="snowfall">` using pre-rendered offscreen sprites (tiny distant particles, medium realistic flakes & crystals, large foreground flakes, and close blurred bokeh snow) with varying speeds and wind drift. Runs automatically with no toggle button.
 - **Automatic 1-second colour-cycling** via smooth `@property` CSS custom-property transitions across seven palettes: Emerald Green, Christmas Red, Golden Yellow, Icy Blue, Turquoise, Violet, and Magenta (updating the sky, ambient snow tint, greeting lettering, top bulbs, and tree lights).
 - **Hidden looping background music** playing a locally stored violin instrumental arrangement of *Jingle Bells* (public domain composition, 1857) at `assets/jingle-bells-violin.mp3` with no visible player controls or hints. It attempts immediate autoplay on load and silently starts on the first user interaction if the browser blocks audible autoplay.

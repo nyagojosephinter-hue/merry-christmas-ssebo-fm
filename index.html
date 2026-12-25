@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#02091e">
-  <meta name="description" content="Nyago Donjoze wishes u a fuckin' merry Chritmass. — an animated winter-night Christmas greeting with heavy snowfall, colour-changing lights, and Jingle Bells violin instrumental.">
-  <meta property="og:title" content="Nyago Donjoze wishes u a fuckin' merry Chritmass.">
-  <meta property="og:description" content="A cinematic, glowing Christmas greeting with constant snowfall and violin Jingle Bells.">
-  <title>Nyago Donjoze wishes u a fuckin' merry Chritmass.</title>
+  <meta name="description" content="Ssebo FM 106.3, Kirimani wishes you a merry Christmas — an animated winter-night Christmas greeting with heavy snowfall, colour-changing lights, Santa on a sleigh, and Jingle Bells violin instrumental.">
+  <meta property="og:title" content="Ssebo FM 106.3, Kirimani wishes you a merry Christmas">
+  <meta property="og:description" content="A cinematic, glowing Christmas greeting with Santa on a sleigh, constant snowfall, and violin Jingle Bells.">
+  <title>Ssebo FM 106.3, Kirimani wishes you a merry Christmas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lobster+Two:ital,wght@0,700;1,700&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -208,7 +208,7 @@
     <div class="scenery-bg-tint"></div>
   </div>
 
-  <!-- Layer 2: Existing Santa SVG layer (VERBATIM, UNTOUCHED, NO FILTERS) -->
+  <!-- Layer 2: Santa on a Sleigh SVG layer -->
   <div class="wallpaper" aria-hidden="true">
     <svg class="scene-svg wallpaper-art" viewBox="0 0 600 720" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
@@ -217,124 +217,175 @@
             </linearGradient>
             <radialGradient id="moonGlow"><stop stop-color="#f3e7c2" stop-opacity=".35"/><stop offset="1" stop-color="#f3e7c2" stop-opacity="0"/></radialGradient>
             <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e4e6d9"/><stop offset="1" stop-color="#879c91"/></linearGradient>
-            <linearGradient id="bark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6c5942"/><stop offset=".45" stop-color="#392f25"/><stop offset="1" stop-color="#1d211b"/></linearGradient>
-            <linearGradient id="rope" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#715b3d"/><stop offset=".25" stop-color="#d7c092"/><stop offset=".52" stop-color="#f0dfb8"/><stop offset=".77" stop-color="#b29468"/><stop offset="1" stop-color="#655239"/></linearGradient>
             <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c94c48"/><stop offset=".45" stop-color="#9f2631"/><stop offset="1" stop-color="#591923"/></linearGradient>
             <linearGradient id="coatLight" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ef7160"/><stop offset="1" stop-color="#97242f"/></linearGradient>
+            <linearGradient id="sleighBody" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#d6313a"/><stop offset=".48" stop-color="#a11622"/><stop offset="1" stop-color="#540a14"/></linearGradient>
+            <linearGradient id="sleighDark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7a121c"/><stop offset="1" stop-color="#3b080e"/></linearGradient>
+            <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a8"/><stop offset=".45" stop-color="#e3b146"/><stop offset=".85" stop-color="#a6721f"/><stop offset="1" stop-color="#f7da7c"/></linearGradient>
+            <linearGradient id="sackGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4945a"/><stop offset=".55" stop-color="#8c5f32"/><stop offset="1" stop-color="#523318"/></linearGradient>
             <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf3"/><stop offset=".7" stop-color="#d8d6ca"/><stop offset="1" stop-color="#aaa99e"/></linearGradient>
             <radialGradient id="skin" cx="35%" cy="26%"><stop stop-color="#f8d7b7"/><stop offset=".72" stop-color="#dba47e"/><stop offset="1" stop-color="#a96850"/></radialGradient>
-            <linearGradient id="boots" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#394138"/><stop offset="1" stop-color="#111914"/></linearGradient>
+            <linearGradient id="trailGold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffe78a" stop-opacity="0"/><stop offset=".55" stop-color="#ffd25a" stop-opacity=".55"/><stop offset="1" stop-color="#fff4bf" stop-opacity=".1"/></linearGradient>
             <filter id="softShadow" x="-40%" y="-30%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
             <filter id="objectShadow" x="-40%" y="-30%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <pattern id="ropeFibres" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(26)"><path d="M0 0V8 M4 0V8" stroke="#5d4c35" stroke-opacity=".28" stroke-width="1"/><path d="M2 0V8" stroke="#fff0cf" stroke-opacity=".34" stroke-width="1"/></pattern>
           </defs>
 
           <rect width="600" height="720" fill="url(#sky)"/>
           <circle cx="450" cy="168" r="175" fill="url(#moonGlow)"/>
-          <circle cx="454" cy="164" r="48" fill="#e8e3cb" opacity=".8"/>
+          <circle cx="454" cy="164" r="48" fill="#e8e3cb" opacity=".82"/>
           <circle cx="438" cy="151" r="7" fill="#b7b7a5" opacity=".26"/><circle cx="474" cy="181" r="11" fill="#b7b7a5" opacity=".18"/>
+
+          <!-- Twinkling sky stars -->
+          <g fill="#fff8df" opacity=".75">
+            <circle cx="110" cy="88" r="1.8"/><circle cx="195" cy="142" r="2.2"/><circle cx="290" cy="76" r="1.6"/>
+            <circle cx="352" cy="118" r="2"/><circle cx="534" cy="92" r="1.9"/><circle cx="556" cy="240" r="1.6"/>
+            <circle cx="148" cy="248" r="1.5"/><circle cx="250" cy="210" r="1.8"/>
+          </g>
 
           <!-- Distant winter forest -->
           <g opacity=".7" fill="#091a15">
-            <path d="M0 390 45 260 65 323 95 226 133 390Z"/><path d="M85 410 140 244 166 321 200 215 250 410Z"/>
-            <path d="M390 390 429 247 452 310 488 207 540 390Z"/><path d="M492 398 535 276 553 326 581 245 620 400Z"/>
+            <path d="M0 440 45 310 65 373 95 276 133 440Z"/><path d="M85 450 140 294 166 371 200 265 250 450Z"/>
+            <path d="M390 440 429 297 452 360 488 257 540 440Z"/><path d="M492 448 535 326 553 376 581 295 620 450Z"/>
           </g>
           <g opacity=".28" fill="#315044">
-            <path d="M12 414 46 318 67 366 91 291 127 414Z"/><path d="M443 408 478 297 497 354 525 270 566 408Z"/>
+            <path d="M12 454 46 358 67 406 91 331 127 454Z"/><path d="M443 448 478 337 497 394 525 310 566 448Z"/>
           </g>
 
-          <!-- Ground haze and snow -->
-          <ellipse cx="300" cy="681" rx="255" ry="46" fill="#020806" opacity=".5" filter="url(#softShadow)"/>
-          <path d="M0 642 Q106 613 199 647 T394 641 T600 635 V720 H0Z" fill="url(#snow)" opacity=".91"/>
-          <path d="M0 667 Q120 646 221 671 T420 659 T600 666" fill="none" stroke="#f7f4e7" stroke-opacity=".55" stroke-width="3"/>
+          <!-- Ground haze and rolling snow hills -->
+          <ellipse cx="315" cy="656" rx="235" ry="38" fill="#020806" opacity=".46" filter="url(#softShadow)"/>
+          <path d="M0 628 Q106 599 199 633 T394 627 T600 621 V720 H0Z" fill="url(#snow)" opacity=".92"/>
+          <path d="M0 654 Q120 634 221 659 T420 647 T600 654" fill="none" stroke="#f7f4e7" stroke-opacity=".55" stroke-width="3"/>
 
-          <!-- Tree trunk and heavy snow-covered branch -->
-          <path d="M-24 0 Q38 65 107 57 Q172 46 232 69 Q277 85 329 67 Q404 39 473 57 Q526 70 624 23" fill="none" stroke="#0a100c" stroke-width="51" stroke-linecap="round"/>
-          <path d="M-24 0 Q38 65 107 57 Q172 46 232 69 Q277 85 329 67 Q404 39 473 57 Q526 70 624 23" fill="none" stroke="url(#bark)" stroke-width="38" stroke-linecap="round"/>
-          <path d="M-16 -7 Q55 48 112 43 Q176 33 233 55 Q285 73 334 54 Q411 27 477 43 Q540 57 618 10" fill="none" stroke="#e1e4d7" stroke-width="12" stroke-linecap="round"/>
-          <path d="M22 30 Q80 79 135 70 M409 49 Q468 27 522 46" fill="none" stroke="#fffdf0" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"/>
-          <path d="M52 56 70 95 M114 55 133 88 M467 44 485 80 M534 36 550 67" stroke="#e8e6d8" stroke-width="5" stroke-linecap="round" opacity=".8"/>
-
-          <!-- Rope, noose and Santa swing together from the branch -->
-          <g class="hanging-scene" filter="url(#objectShadow)">
-            <!-- Rope descending behind Santa -->
-            <path d="M300 64 C300 147 301 263 300 384" fill="none" stroke="#120f0a" stroke-width="17" stroke-linecap="round" opacity=".65" transform="translate(3 5)"/>
-            <path d="M300 64 C300 147 301 263 300 384" fill="none" stroke="url(#rope)" stroke-width="12" stroke-linecap="round"/>
-            <path d="M300 64 C300 147 301 263 300 384" fill="none" stroke="url(#ropeFibres)" stroke-width="10" stroke-linecap="round"/>
-
-            <!-- Back half of the loop circles the neck; front half is drawn later over the throat -->
-            <path d="M300 383 C260 383 235 397 237 423 C239 451 267 462 300 462 C334 462 361 450 363 423 C365 397 340 383 300 383Z" fill="none" stroke="#17130c" stroke-width="17" opacity=".7" transform="translate(3 5)"/>
-            <path d="M300 383 C260 383 235 397 237 423 C239 451 267 462 300 462 C334 462 361 450 363 423 C365 397 340 383 300 383Z" fill="none" stroke="url(#rope)" stroke-width="12"/>
-            <path d="M300 383 C260 383 235 397 237 423 C239 451 267 462 300 462 C334 462 361 450 363 423 C365 397 340 383 300 383Z" fill="none" stroke="url(#ropeFibres)" stroke-width="10"/>
-
-            <!-- Santa's dangling body -->
-            <g>
-              <!-- Arms -->
-              <path d="M235 459 C211 474 196 510 188 550 L181 582" fill="none" stroke="#641b24" stroke-width="42" stroke-linecap="round"/>
-              <path d="M235 456 C211 474 200 512 191 548" fill="none" stroke="url(#coatLight)" stroke-width="33" stroke-linecap="round"/>
-              <path d="M365 459 C390 475 405 511 414 550 L421 581" fill="none" stroke="#641b24" stroke-width="42" stroke-linecap="round"/>
-              <path d="M365 456 C389 474 401 512 411 548" fill="none" stroke="url(#coatLight)" stroke-width="33" stroke-linecap="round"/>
-              <path d="M174 569 Q190 557 204 574 L202 599 Q187 610 171 596Z M398 574 Q414 557 430 570 L433 596 Q415 612 400 599Z" fill="url(#fur)" stroke="#9b9b8c" stroke-width="3"/>
-              <path d="M180 599 Q191 607 202 596 L202 626 Q192 642 178 625Z M402 596 Q414 607 429 597 L430 625 Q415 642 402 626Z" fill="url(#skin)"/>
-
-              <!-- Coat body -->
-              <path d="M235 443 Q300 423 365 443 L390 602 Q301 632 210 602Z" fill="url(#coat)" stroke="#4c1720" stroke-width="6"/>
-              <path d="M235 453 Q266 438 284 446 L273 602 L220 591Z" fill="#d5544e" opacity=".48"/>
-              <path d="M365 453 Q335 438 316 446 L328 603 L381 591Z" fill="#4d111c" opacity=".32"/>
-              <path d="M300 451 L300 604" stroke="#eee9db" stroke-width="15"/>
-              <path d="M300 451 L300 604" stroke="#bcb9ae" stroke-width="2" opacity=".65"/>
-              <path d="M218 584 Q301 607 384 584 L390 608 Q301 634 210 608Z" fill="url(#fur)" stroke="#aaa99b" stroke-width="3"/>
-
-              <!-- Belt and buckle -->
-              <path d="M218 530 Q301 547 382 530 L386 554 Q301 572 214 554Z" fill="#252a20" stroke="#11170f" stroke-width="4"/>
-              <rect x="282" y="531" width="38" height="34" rx="4" fill="#d6b66d" stroke="#755a31" stroke-width="4"/>
-              <rect x="291" y="539" width="20" height="18" rx="2" fill="#29362c"/>
-              <path d="M235 536 Q250 540 263 539 M338 539 364 535" stroke="#987b4e" stroke-width="3" opacity=".7"/>
-
-              <!-- Trousers and boots -->
-              <path d="M254 610 Q269 615 289 613 L282 671 L262 690 L238 682 L244 649Z" fill="#252c27" stroke="#101712" stroke-width="5"/>
-              <path d="M312 613 Q333 613 349 608 L360 648 L365 681 L340 690 L319 671Z" fill="#202922" stroke="#101712" stroke-width="5"/>
-              <path d="M239 675 Q259 665 283 679 L289 699 Q261 713 229 700Z M337 679 Q360 665 377 679 L386 700 Q356 714 331 700Z" fill="url(#boots)" stroke="#0a100d" stroke-width="5"/>
-              <path d="M238 684 Q261 691 284 684 M339 684 Q360 691 380 683" stroke="#d7b76c" stroke-width="5"/>
+          <!-- Santa on his festive sleigh (gliding gently across the scene) -->
+          <g class="sleigh-scene" filter="url(#objectShadow)">
+            <!-- Magical golden stardust trail sweeping behind the sleigh -->
+            <path d="M460 560 Q525 545 588 500" fill="none" stroke="url(#trailGold)" stroke-width="10" stroke-linecap="round"/>
+            <path d="M480 515 Q540 492 595 445" fill="none" stroke="url(#trailGold)" stroke-width="5" stroke-linecap="round"/>
+            <g fill="#fff0a6" opacity=".9">
+              <circle cx="515" cy="528" r="3"/><circle cx="542" cy="508" r="2.2"/><circle cx="566" cy="482" r="2.8"/>
+              <circle cx="502" cy="472" r="2"/><circle cx="548" cy="456" r="2.4"/><circle cx="578" cy="428" r="1.8"/>
             </g>
 
-            <!-- Head, face and hat -->
-            <g>
-              <path d="M232 286 Q221 231 270 207 Q320 187 361 228 Q381 250 369 293 L344 314 L244 310Z" fill="#8f202a" stroke="#521821" stroke-width="6"/>
-              <path d="M239 281 Q247 225 292 211 Q329 204 354 244 Q317 225 285 252 Q261 272 239 281Z" fill="#d74643" opacity=".8"/>
-              <path d="M226 283 Q298 263 373 285 L376 312 Q302 330 225 309Z" fill="url(#fur)" stroke="#99988d" stroke-width="4"/>
-              <path d="M230 287 Q299 271 369 290" fill="none" stroke="#fffdf4" stroke-width="6" opacity=".65"/>
-              <circle cx="360" cy="224" r="23" fill="url(#fur)" stroke="#a8a699" stroke-width="4"/>
+            <!-- Back runner (depth layer) -->
+            <path d="M168 584 Q134 576 130 546 Q128 524 148 522 Q160 521 162 534 Q163 543 153 546" fill="none" stroke="#8a6220" stroke-width="9" stroke-linecap="round"/>
+            <path d="M168 584 L484 578 Q514 576 520 554" fill="none" stroke="#8a6220" stroke-width="9" stroke-linecap="round"/>
 
-              <ellipse cx="300" cy="333" rx="75" ry="78" fill="url(#skin)" stroke="#98664f" stroke-width="4"/>
-              <path d="M270 385 Q300 402 330 385 L338 450 Q300 466 262 450Z" fill="url(#skin)" stroke="#98664f" stroke-width="2" opacity=".96"/>
-              <ellipse cx="225" cy="339" rx="12" ry="19" fill="#c98968" stroke="#98664f" stroke-width="3"/>
-              <ellipse cx="375" cy="339" rx="12" ry="19" fill="#c98968" stroke="#98664f" stroke-width="3"/>
-              <path d="M255 327 Q270 319 284 326 M316 326 Q331 319 346 327" fill="none" stroke="#7c5444" stroke-width="5" stroke-linecap="round"/>
-              <!-- Closed eyes: lifeless expression without injury detail -->
-              <path d="M258 344 Q272 352 285 343 M315 343 Q329 352 343 344" fill="none" stroke="#533c34" stroke-width="4" stroke-linecap="round"/>
-              <path d="M260 339 255 335 M281 339 286 335 M317 339 312 335 M339 339 344 335" stroke="#533c34" stroke-width="2" stroke-linecap="round"/>
-              <ellipse cx="300" cy="365" rx="12" ry="9" fill="#b9785c"/>
-              <path d="M287 382 Q300 387 313 382" fill="none" stroke="#865244" stroke-width="3" stroke-linecap="round"/>
+            <!-- Overflowing toy sack tucked behind Santa -->
+            <g transform="translate(328, 344)">
+              <!-- Wrapped presents peeking out of the sack -->
+              <rect x="28" y="-12" width="38" height="36" rx="3" transform="rotate(-14 47 6)" fill="#1d6f49" stroke="#0b3622" stroke-width="2.5"/>
+              <rect x="44" y="-13" width="7" height="38" transform="rotate(-14 47 6)" fill="url(#goldTrim)"/>
+              <rect x="64" y="-4" width="36" height="34" rx="3" transform="rotate(12 82 13)" fill="#2b6cb0" stroke="#15375c" stroke-width="2.5"/>
+              <rect x="78" y="-5" width="7" height="36" transform="rotate(12 82 13)" fill="#ffe066"/>
+              <rect x="4" y="2" width="32" height="28" rx="3" transform="rotate(-24 20 16)" fill="#e32b3a" stroke="#690e17" stroke-width="2"/>
+              <rect x="16" y="1" width="6" height="30" transform="rotate(-24 20 16)" fill="url(#goldTrim)"/>
+              <!-- Candy cane peeking out -->
+              <path d="M100 18 L112 -8 Q118 -20 128 -14 Q134 -10 128 -2" fill="none" stroke="#fffdf5" stroke-width="7" stroke-linecap="round"/>
+              <path d="M100 18 L112 -8 Q118 -20 128 -14 Q134 -10 128 -2" fill="none" stroke="#d92130" stroke-width="7" stroke-dasharray="6 6" stroke-linecap="round"/>
 
-              <!-- Beard and moustache -->
-              <path d="M235 351 Q218 371 231 390 Q238 410 273 413 Q300 423 327 413 Q364 410 371 390 Q382 373 365 351 Q349 380 326 382 Q300 395 276 382 Q251 380 235 351Z" fill="url(#fur)" stroke="#aaa99d" stroke-width="5"/>
-              <path d="M244 383 Q257 401 280 397 Q300 408 320 397 Q345 402 359 383" fill="none" stroke="#c4c3b9" stroke-width="4" stroke-linecap="round"/>
-              <path d="M260 406 Q278 416 291 406 M309 406 Q327 416 342 405" fill="none" stroke="#c6c5bb" stroke-width="4" stroke-linecap="round"/>
-              <path d="M252 362 Q266 350 285 365 Q299 378 300 391 Q285 382 273 381 Q258 380 252 362Z M348 362 Q334 350 315 365 Q301 378 300 391 Q315 382 327 381 Q342 380 348 362Z" fill="#fffdf3" stroke="#cfcdc2" stroke-width="3"/>
+              <!-- Burlap sack body -->
+              <path d="M18 32 Q0 72 8 118 Q18 148 68 150 Q122 150 132 114 Q142 74 114 34 Q86 14 54 16 Q32 18 18 32 Z" fill="url(#sackGrad)" stroke="#3d240f" stroke-width="3.5"/>
+              <path d="M22 34 Q68 54 114 36" fill="none" stroke="#d4a66a" stroke-width="3" opacity=".7"/>
+              <path d="M16 40 Q68 62 120 42" fill="none" stroke="#a61c28" stroke-width="6" stroke-linecap="round"/>
+              <!-- Sack highlight -->
+              <path d="M28 62 Q40 50 56 54" fill="none" stroke="#e0b57e" stroke-width="4" stroke-linecap="round" opacity=".45"/>
             </g>
 
-            <!-- Front of the rope visibly passes around the neck, below the beard and above the coat collar -->
-            <path d="M239 420 Q264 442 300 446 Q337 442 361 420" fill="none" stroke="#17130c" stroke-width="18" stroke-linecap="round" opacity=".8" transform="translate(2 5)"/>
-            <path d="M239 420 Q264 442 300 446 Q337 442 361 420" fill="none" stroke="url(#rope)" stroke-width="13" stroke-linecap="round"/>
-            <path d="M239 420 Q264 442 300 446 Q337 442 361 420" fill="none" stroke="url(#ropeFibres)" stroke-width="10" stroke-linecap="round"/>
-            <!-- Compact knot at the right side of the loop -->
-            <path d="M356 418 Q372 404 381 417 Q384 428 370 434 L359 427 Q367 419 372 415" fill="none" stroke="#241b10" stroke-width="12" stroke-linecap="round"/>
-            <path d="M356 418 Q372 404 381 417 Q384 428 370 434 L359 427 Q367 419 372 415" fill="none" stroke="url(#rope)" stroke-width="8" stroke-linecap="round"/>
-            <path d="M361 431 Q374 448 386 451" fill="none" stroke="url(#rope)" stroke-width="8" stroke-linecap="round"/>
+            <!-- Back inside wall of sleigh -->
+            <path d="M196 440 Q285 455 375 436 Q430 424 468 386 L478 492 L198 518 Z" fill="url(#sleighDark)" stroke="#36060b" stroke-width="3"/>
+
+            <!-- Jolly Santa Claus seated in the sleigh -->
+            <g transform="translate(222, 232)">
+              <!-- Back arm reaching toward the front rein -->
+              <path d="M52 162 Q18 178 -10 206" fill="none" stroke="#851c26" stroke-width="28" stroke-linecap="round"/>
+              <path d="M52 162 Q18 178 -10 206" fill="none" stroke="url(#coat)" stroke-width="22" stroke-linecap="round"/>
+              <circle cx="-12" cy="208" r="13" fill="url(#fur)" stroke="#9e9d90" stroke-width="2"/>
+              <circle cx="-18" cy="212" r="11" fill="#2b211d"/>
+
+              <!-- Torso in red coat -->
+              <path d="M36 140 Q90 124 142 146 L156 238 Q92 256 28 238 Z" fill="url(#coat)" stroke="#4c1720" stroke-width="4.5"/>
+              <path d="M40 150 Q74 138 92 146 L84 236 L34 228 Z" fill="#d9534c" opacity=".42"/>
+              <!-- Center white fur trim -->
+              <path d="M88 142 L88 238" stroke="#f5f2e6" stroke-width="14"/>
+              <path d="M88 142 L88 238" stroke="#c2bfb4" stroke-width="2" opacity=".6"/>
+              <!-- Black belt & gold buckle -->
+              <path d="M31 196 Q90 212 151 194 L154 214 Q90 232 28 214 Z" fill="#222720" stroke="#10150e" stroke-width="3"/>
+              <rect x="74" y="196" width="30" height="26" rx="4" fill="url(#goldTrim)" stroke="#6e4e18" stroke-width="3"/>
+              <rect x="81" y="202" width="16" height="14" rx="2" fill="#29362c"/>
+
+              <!-- Raised waving front arm -->
+              <path d="M126 154 Q166 138 176 92" fill="none" stroke="#6b1822" stroke-width="30" stroke-linecap="round"/>
+              <path d="M126 154 Q166 138 176 92" fill="none" stroke="url(#coatLight)" stroke-width="23" stroke-linecap="round"/>
+              <ellipse cx="177" cy="88" rx="14" ry="10" transform="rotate(-12 177 88)" fill="url(#fur)" stroke="#9e9d90" stroke-width="2.5"/>
+              <!-- Waving mitten hand -->
+              <path d="M168 78 Q166 56 180 54 Q194 52 194 74 Q194 84 180 86 Z" fill="#3a2c26" stroke="#1c1411" stroke-width="2.5"/>
+              <path d="M168 72 Q158 64 162 56 Q168 52 174 62" fill="#3a2c26" stroke="#1c1411" stroke-width="2"/>
+
+              <!-- Head & joyful smiling face -->
+              <g transform="translate(8, 0)">
+                <!-- Santa hat -->
+                <path d="M32 68 Q26 18 76 6 Q116 -2 138 28 Q148 42 158 64 Q138 42 110 38 Q78 34 32 68 Z" fill="#a8202c" stroke="#52121b" stroke-width="4.5" stroke-linejoin="round"/>
+                <path d="M40 60 Q48 22 92 14 Q118 12 132 34 Q102 22 72 40 Z" fill="#e04f4a" opacity=".75"/>
+                <circle cx="158" cy="68" r="16" fill="url(#fur)" stroke="#a3a296" stroke-width="3"/>
+                <path d="M26 66 Q82 48 134 66 L136 86 Q82 100 24 84 Z" fill="url(#fur)" stroke="#99988d" stroke-width="3.5"/>
+
+                <!-- Face -->
+                <ellipse cx="80" cy="108" rx="48" ry="48" fill="url(#skin)" stroke="#98664f" stroke-width="3"/>
+                <!-- Rosy cheeks -->
+                <ellipse cx="52" cy="116" rx="9" ry="5.5" fill="#eb7c78" opacity=".55"/>
+                <ellipse cx="108" cy="116" rx="9" ry="5.5" fill="#eb7c78" opacity=".55"/>
+                <!-- Happy eyebrows -->
+                <path d="M52 94 Q62 86 72 93 M88 93 Q98 86 108 94" fill="none" stroke="#f5f2e6" stroke-width="5" stroke-linecap="round"/>
+                <!-- Twinkling open eyes -->
+                <circle cx="63" cy="104" r="4.5" fill="#2b211d"/>
+                <circle cx="97" cy="104" r="4.5" fill="#2b211d"/>
+                <circle cx="61.5" cy="102.5" r="1.6" fill="#ffffff"/>
+                <circle cx="95.5" cy="102.5" r="1.6" fill="#ffffff"/>
+                <!-- Round nose -->
+                <ellipse cx="80" cy="114" rx="9" ry="7" fill="#d97b62"/>
+                <ellipse cx="77" cy="112" rx="3" ry="2" fill="#f7c4b5" opacity=".7"/>
+                <!-- Big jolly open smile -->
+                <path d="M67 127 Q80 140 93 127" fill="#7a262c" stroke="#5e1b20" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Fluffy white beard & curly moustache -->
+                <path d="M32 114 Q22 140 38 158 Q56 178 80 182 Q104 178 122 158 Q138 140 128 114 Q114 134 98 134 Q80 144 62 134 Q46 134 32 114 Z" fill="url(#fur)" stroke="#aaa99d" stroke-width="3.5"/>
+                <path d="M44 122 Q60 112 78 124 Q80 128 80 132 Q62 128 48 132 Q42 129 44 122 Z M116 122 Q100 112 82 124 Q80 128 80 132 Q98 128 112 132 Q118 129 116 122 Z" fill="#fffdf3" stroke="#cfcdc2" stroke-width="2.5"/>
+              </g>
+            </g>
+
+            <!-- Golden sleigh side panel (in front of Santa & sack) -->
+            <path d="M168 438 C164 466 174 510 218 524 L438 522 C476 520 508 482 512 430 C514 404 504 388 492 388 C478 388 474 404 476 416 C452 464 400 478 320 478 C258 478 214 464 196 426 C188 410 171 416 168 438 Z" fill="url(#sleighBody)" stroke="#4a070e" stroke-width="4.5" stroke-linejoin="round"/>
+            <!-- Highlight sheen along sleigh curve -->
+            <path d="M188 452 C214 484 268 494 338 492 C412 490 462 470 486 422" fill="none" stroke="#ff7a7a" stroke-width="5" stroke-linecap="round" opacity=".38"/>
+            <!-- Ornate gold top rim -->
+            <path d="M170 436 C174 416 190 412 198 428 C216 466 260 478 320 478 C400 478 452 464 476 416 C474 402 480 388 494 388 C508 388 515 404 512 428" fill="none" stroke="url(#goldTrim)" stroke-width="9" stroke-linecap="round"/>
+            <!-- Ornate gold decorative scroll on sleigh side -->
+            <path d="M236 502 Q278 486 318 504 Q358 518 402 498 Q434 484 462 462" fill="none" stroke="url(#goldTrim)" stroke-width="4.5" stroke-linecap="round" opacity=".9"/>
+            <circle cx="232" cy="503" r="5" fill="#ffe78c"/>
+            <circle cx="354" cy="506" r="4" fill="#ffe78c"/>
+            <circle cx="466" cy="458" r="5" fill="#ffe78c"/>
+            <!-- Front scroll tip highlight -->
+            <circle cx="182" cy="426" r="6" fill="url(#goldTrim)"/>
+            <circle cx="494" cy="396" r="8" fill="url(#goldTrim)"/>
+
+            <!-- Front golden strut braces connecting body to runner -->
+            <path d="M250 520 L236 592 M352 520 L352 590 M442 512 L464 584" fill="none" stroke="url(#goldTrim)" stroke-width="9" stroke-linecap="round"/>
+            <path d="M250 520 L236 592 M352 520 L352 590 M442 512 L464 584" fill="none" stroke="#6b4b16" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+
+            <!-- Main front curved gold runner -->
+            <path d="M180 594 Q130 590 124 548 Q120 516 148 510 Q168 506 172 524 Q175 540 160 546 Q148 548 144 536" fill="none" stroke="#5c3f12" stroke-width="17" stroke-linecap="round" opacity=".55" transform="translate(2 4)"/>
+            <path d="M180 594 Q130 590 124 548 Q120 516 148 510 Q168 506 172 524 Q175 540 160 546 Q148 548 144 536" fill="none" stroke="url(#goldTrim)" stroke-width="12" stroke-linecap="round"/>
+            <path d="M180 594 L490 588 Q526 586 534 558" fill="none" stroke="#5c3f12" stroke-width="17" stroke-linecap="round" opacity=".55" transform="translate(2 4)"/>
+            <path d="M180 594 L490 588 Q526 586 534 558" fill="none" stroke="url(#goldTrim)" stroke-width="12" stroke-linecap="round"/>
+            <!-- Crisp white specular glint on runner -->
+            <path d="M192 591 L486 585" fill="none" stroke="#fff9d6" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+
+            <!-- Golden ribbon reins extending gracefully from the front of the sleigh -->
+            <path d="M210 440 Q152 462 112 430" fill="none" stroke="url(#goldTrim)" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="112" cy="430" r="4" fill="#ffe78c"/>
           </g>
 
-          <!-- Snow caught on branch and foreground -->
+          <!-- Foreground gentle snow sparkles -->
           <g fill="#f2f2e7" opacity=".9">
             <circle cx="81" cy="113" r="2"/><circle cx="158" cy="178" r="2.5"/><circle cx="502" cy="271" r="2"/>
             <circle cx="78" cy="480" r="2.5"/><circle cx="515" cy="444" r="2"/><circle cx="457" cy="582" r="3"/>
@@ -778,7 +829,7 @@
       <h1 class="hero-headline">
         <span class="line-top">
           <span class="l337-anchor">
-            <!-- Festive Santa hat perched on top-left of Nyago -->
+            <!-- Festive Santa hat perched on top-left of Ssebo -->
             <svg class="greeting-hat" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <defs>
                 <linearGradient id="hatRed" x1="0" y1="0" x2="1" y2="1">
@@ -797,16 +848,16 @@
               <circle cx="107" cy="48" r="11" fill="url(#hatFur)" stroke="#8b9ab8" stroke-width="2"/>
               <path d="M8 66 Q48 52 84 68 Q88 82 48 84 Q10 82 8 66 Z" fill="url(#hatFur)" stroke="#8b9ab8" stroke-width="2"/>
             </svg>
-            <span class="word-l337 glow-3d" data-text="Nyago">Nyago</span>
+            <span class="word-l337 glow-3d" data-text="Ssebo">Ssebo</span>
           </span>
-          <span class="word-trojan glow-3d" data-text="Donjoze">Donjoze</span>
+          <span class="word-trojan glow-3d" data-text="FM 106.3,">FM 106.3,</span>
         </span>
         <span class="line-mid">
-          <span class="word-mid glow-3d" data-text="wishes u a fuckin'">wishes u a fuckin'</span>
+          <span class="word-mid glow-3d" data-text="Kirimani wishes you a">Kirimani wishes you a</span>
         </span>
         <span class="line-bot">
           <span class="word-merry glow-3d" data-text="merry">merry</span>
-          <span class="word-christmass glow-3d" data-text="Chritmass.">Chritmass.</span>
+          <span class="word-christmass glow-3d" data-text="Christmas">Christmas</span>
         </span>
       </h1>
 
